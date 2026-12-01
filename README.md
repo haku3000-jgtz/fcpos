@@ -1,0 +1,4 @@
+- uses: actions/checkout@v7
+- uses: actions/setup-java@v6
+- uses: android-actions/setup-android@v4
+- uses: actions/upload-artifact@v4
